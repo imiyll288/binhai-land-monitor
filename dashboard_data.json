@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-09T08:38:55+08:00",
+  "updated_at": "2026-12-10T08:31:35+08:00",
   "records": [
+    {
+      "title": "津滨高（挂）G2026-6号",
+      "code": "津滨高（挂）G2026-6号",
+      "date": "2026-12-09",
+      "category": "成交结果",
+      "url": "https://ggzy.zwfwb.tj.gov.cn/p54/1803536.html",
+      "source": "天津市公共资源交易平台",
+      "sources": [
+        "天津市公共资源交易平台"
+      ]
+    },
+    {
+      "title": "津滨保（挂）G2026-11号",
+      "code": "津滨保（挂）G2026-11号",
+      "date": "2026-12-09",
+      "category": "成交结果",
+      "url": "https://ggzy.zwfwb.tj.gov.cn/p54/1803535.html",
+      "source": "天津市公共资源交易平台",
+      "sources": [
+        "天津市公共资源交易平台"
+      ]
+    },
+    {
+      "title": "津滨保（挂）G2026-10号",
+      "code": "津滨保（挂）G2026-10号",
+      "date": "2026-12-09",
+      "category": "成交结果",
+      "url": "https://ggzy.zwfwb.tj.gov.cn/p54/1803534.html",
+      "source": "天津市公共资源交易平台",
+      "sources": [
+        "天津市公共资源交易平台"
+      ]
+    },
     {
       "title": "津滨生（挂）G2026-4号",
       "code": "津滨生（挂）G2026-4号",
@@ -7515,7 +7548,7 @@
   "source_status": {
     "天津市公共资源交易平台": {
       "ok": true,
-      "count": 565,
+      "count": 568,
       "message": ""
     },
     "天津市规划和自然资源局": {
