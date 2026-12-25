@@ -1,6 +1,61 @@
 {
-  "updated_at": "2026-12-23T08:34:53+08:00",
+  "updated_at": "2026-12-25T08:30:19+08:00",
   "records": [
+    {
+      "title": "津滨轻纺（挂）G2026-3号",
+      "code": "津滨轻纺（挂）G2026-3号",
+      "date": "2026-12-23",
+      "category": "成交结果",
+      "url": "https://ggzy.zwfwb.tj.gov.cn/p54/1808535.html",
+      "source": "天津市公共资源交易平台",
+      "sources": [
+        "天津市公共资源交易平台"
+      ]
+    },
+    {
+      "title": "津滨开（挂）G2026-14号",
+      "code": "津滨开（挂）G2026-14号",
+      "date": "2026-12-23",
+      "category": "成交结果",
+      "url": "https://ggzy.zwfwb.tj.gov.cn/p54/1808537.html",
+      "source": "天津市公共资源交易平台",
+      "sources": [
+        "天津市公共资源交易平台"
+      ]
+    },
+    {
+      "title": "津滨开（挂）G2026-13号",
+      "code": "津滨开（挂）G2026-13号",
+      "date": "2026-12-23",
+      "category": "成交结果",
+      "url": "https://ggzy.zwfwb.tj.gov.cn/p54/1808538.html",
+      "source": "天津市公共资源交易平台",
+      "sources": [
+        "天津市公共资源交易平台"
+      ]
+    },
+    {
+      "title": "津滨开（挂）G2026-12号",
+      "code": "津滨开（挂）G2026-12号",
+      "date": "2026-12-23",
+      "category": "成交结果",
+      "url": "https://ggzy.zwfwb.tj.gov.cn/p54/1808539.html",
+      "source": "天津市公共资源交易平台",
+      "sources": [
+        "天津市公共资源交易平台"
+      ]
+    },
+    {
+      "title": "津滨东（挂）G2026-1号",
+      "code": "津滨东（挂）G2026-1号",
+      "date": "2026-12-23",
+      "category": "成交结果",
+      "url": "https://ggzy.zwfwb.tj.gov.cn/p54/1808536.html",
+      "source": "天津市公共资源交易平台",
+      "sources": [
+        "天津市公共资源交易平台"
+      ]
+    },
     {
       "title": "津滨高（挂）G2026-6号",
       "code": "津滨高（挂）G2026-6号",
@@ -7548,12 +7603,12 @@
   "source_status": {
     "天津市公共资源交易平台": {
       "ok": true,
-      "count": 568,
+      "count": 573,
       "message": ""
     },
     "天津市规划和自然资源局": {
       "ok": true,
-      "count": 133,
+      "count": 132,
       "message": ""
     }
   }
